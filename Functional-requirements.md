@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td>Expired Advertisement</td>
-    <td>At the very moment an Advertisement with status <b>Assigned</b> passes over the expiration date, its status is set to expired, a notification is sent to both the advertiser and the user. The offer’s status is reverted to <b>open</b></td>
+    <td>At the very moment an Advertisement with status <b>Assigned</b> passes over the expiration date, its status is set to expired, a notification is sent to both the advertiser and the user. The offer’s status is reverted to <b>Open</b></td>
   </tr>
   <tr>
     <td>Ready for review Advertisement</td>
