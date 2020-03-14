@@ -39,4 +39,8 @@
     <td>Minimum advertising offer handling capacity</td>
     <td>The initial system shall be able to handle the entry of orders by advertisers at a minimum rate of 10 per second</td>
   </tr>
+  <tr>
+    <td>Data integrity</td>
+    <td>All monetary amounts must be accurate to two decimal places</td>
+  </tr>
 </table>
