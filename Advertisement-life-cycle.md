@@ -1,0 +1,1 @@
+<div align="center">[[images/Advertisement lifecycle.png]]</div>
