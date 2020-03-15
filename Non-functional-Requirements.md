@@ -4,7 +4,7 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td>Concurrent user handling</td>
+    <td>[[Concurrent user handling|https://github.com/Mihx222/Ader/issues/15]]</td>
     <td>Platform should be able to handle 500 concomitant users</td>
   </tr>
   <tr>
