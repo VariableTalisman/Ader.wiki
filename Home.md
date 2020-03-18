@@ -4,6 +4,6 @@
 
 ### Table of contents:
 * [[Functional requirements|https://github.com/VariableTalisman/Ader/wiki/Functional-requirements]]
-* [[Functional requirements|https://github.com/VariableTalisman/Ader/wiki/Interface-Specifications]]
+* [[Interface Specifications|https://github.com/VariableTalisman/Ader/wiki/Interface-Specifications]]
 * [[Non-functional requirements|https://github.com/VariableTalisman/Ader/wiki/Non-functional-Requirements]]
-* [[Advertisement life-cycle|https://github.com/VariableTalisman/Ader/wiki/Viewpoints-Catalog]]
+* [[Viewpoints catalog|https://github.com/VariableTalisman/Ader/wiki/Viewpoints-Catalog]]
