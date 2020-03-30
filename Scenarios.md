@@ -1,8 +1,11 @@
 ### Application use-case
+<div align="center">[[images/main_use_case.png]]</div>
 
 ### User management
+<div align="center">[[images/Manage users.png]]</div>
 
 ### Advertisement management
+<div align="center">[[images/Manage advertisements.png]]</div>
 
 ## Scenarios
 <table>
