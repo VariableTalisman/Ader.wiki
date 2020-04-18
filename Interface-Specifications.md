@@ -1,14 +1,2 @@
-<table>
-  <tr>
-    <th>Endpoint identifier</th>
-    <th>Components</th>
-    <th>Description</th>
-    <th>Message details</th>
-  </tr>
-  <tr>
-    <td>oauth/login</td>
-    <td>User Service</td>
-    <td>Default login endpoint from the OAuth2 protocol</td>
-    <td>POST</td>
-  </tr>
-</table>
+### Check out full interface specs here:
+[Ader interface specifications](https://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/VariableTalisman/Ader/Ader-interface-specs.html)
