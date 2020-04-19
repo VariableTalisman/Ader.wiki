@@ -7,7 +7,7 @@
 
 ## Informational viewpoint
 ### Entity relationship diagram
-<div align="center">[[images/Ader_ERD.png]]</div>
+<div align="center">[[images/Ader-ERD.png]]</div>
 
 ## Deployment viewpoint
 ### Application run-time
