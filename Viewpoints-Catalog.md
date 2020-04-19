@@ -1,5 +1,5 @@
 ## Functional Viewpoint
-### Application architecture
+### Layered application architecture
 <div align="center">[[images/layered_architecture.png]]</div>
 
 ### Advertisement life-cycle
@@ -9,6 +9,15 @@
 <div align="center">[[images/oauth2.png]]</div>
 
 ## Informational viewpoint
+### Top level domain view
+<div align="center">[[images/Ader-top-down-domain-view.png]]</div>
+
+### Top level repository view
+<div align="center">[[images/Ader-top-level-repository-view.png]]</div>
+
+### Top level service view
+<div align="center">[[images/Ader-top-level-service-view.png]]</div>
+
 ### Entity relationship diagram
 <div align="center">[[images/Ader-ERD.png]]</div>
 
