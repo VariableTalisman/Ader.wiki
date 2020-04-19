@@ -1,4 +1,7 @@
 ## Functional Viewpoint
+### Application architecture
+<div align="center">[[images/layered_architecture.png]]</div>
+
 ### Advertisement life-cycle
 <div align="center">[[images/Advertisement lifecycle.png]]</div>
 
