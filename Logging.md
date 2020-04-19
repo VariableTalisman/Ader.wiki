@@ -57,4 +57,4 @@ If asked to login, enter:
 <br>
 Choose the Ader-backend application from the list and navigate to loggers. Change the log levels:
 <br>
-[INSERT_IMAGE]
+<div align="center">[[images/log_level.png]]</div>
