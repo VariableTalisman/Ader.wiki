@@ -86,3 +86,5 @@ To monitor the Backend application, you can launch the Admin module, which doesn
 **Login:** admin
 <br>
 **Password:** admin
+<br><br>
+The project logs can be found one level above the root path of the project.
