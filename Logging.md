@@ -37,3 +37,24 @@ This aspect executes a method before a controller method is invoked adding the m
 Only one logging related annotation was used in Ader: `@SLF4J`.
 <br>
 This annotation exposes a private static final log variable, so that we don't have to create it for every class we want to log.
+
+### Log level
+Logback allows us to change the log level of the application.
+<br>
+There are 6 levels of logging:
+`TRACE, DEBUG, INFO, WARN, ERROR, OFF`
+<br>
+It is possible to set a different log level for each class separately, through application properties. But this way, we would have to restart the application every time we change the log level.
+<br>
+There is however a way to change the log level at runtime. Just like any other runtime management task, this requires an MBean. Spring boot actuator already has a configured MBean which we can use for this. To connect to actuator's MBeanServer, the Admin module was added.
+
+### Changing the log level at runtime
+Launch the Admin module, and go to: `http://localhost:8081`
+<br>
+If asked to login, enter:
+<br><b>Login:</b> admin
+<br><b>Password:</b> admin
+<br>
+Choose the Ader-backend application from the list and navigate to loggers. Change the log levels:
+<br>
+[INSERT_IMAGE]
