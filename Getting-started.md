@@ -24,48 +24,50 @@ In the URL textbox, enter the following URL:
 <br>
 As the destination path, choose any. The overall window should look like this:
 <br>
-[Insert pull window image here]
+<div align="center">[[images/pull_window.png]]</div>
 <br>
 After pressing "Clone", the project will be pulled from the repository and automatically opened, after which, the IDE will start resolving project dependencies, and once it's done, we are ready to proceed to the next step.
 ### Step 2 - Dependencies
 In Step 1, our IDE resolved all the required dependencies for our Spring application, but it did not do the same thing for our Angular application. We have to do it manually. To do that, go to:
 <br>
-`[ADER_ROOT_PATH]/Frontend/src/main/web`
+<b>[ADER_ROOT_PATH]/Frontend/src/main/web</b>
 <br>
 open a command line there, and execute the following command:
 <br>
-`npm install`
+<b>npm install</b>
 <br>
-The important thing to note here is that npm and ng commands have to be run in the same folder as the **package.json** file.
+The important thing to note here is that npm and ng commands have to be run in the same folder as the <b>package.json</b> file.
 <br>
 Alternatively, you can use the IDE terminal to do the same thing:
 <br>
-[Insert npm install image]
+<div align="center">[[images/npm_install.png]]</div>
 <br>
-**Note**: If you have trouble executing the above command in the command line, right-click and open a Git bash, which you should already have at this point, and execute the command there.
+<b>Note</b>: If you have trouble executing the above command in the command line, right-click and open a Git bash, which you should already have at this point, and execute the command there.
 <br><br>
 If you are using the Ultimate version of the IntelliJ IDEA, it will automatically detect the Angular framework, and allow you to create the necessary configurations in just one click:
 <br>
-[Insert configure angular image here]
+<div align="center">[[images/configure_angular.png]]</div>
 <br>
 This is convenient, as it allows you ro run the Frontend project directly from your IDE. If you are using the Community version however, you will have to run the Frontend project from a command line.
+
 ### Step 3 - Database
 Now that the dependencies are solved for all of our modules, our application is ready to be launched, but we can't do that yet, as we don't have the database yet.
 <br>
 To create it, first launch the PgAdmin server (just search it in the Windows start menu and it should pop up). Connect to the Postgres server with the password you entered during the installation of Postgres. Open the Postgres server, right click on databases and choose create new.
 <br>
-In the name textbox enter name: **Aderdb**. Leave the rest as is. The overall configuration should look like this:
+In the name textbox enter name: <b>Aderdb</b>. Leave the rest as is. The overall configuration should look like this:
 <br>
-[Insert database_creation image]
+<div align="center">[[images/database_creation.png]]</div>
 <br><br>
 Now that we have a database to work with, we have to configure the Spring application to use it. Open the following file:
 <br>
-`[ADER_ROOT_PATH]/Backend/src/main/resources/application.properties`
+<b>[ADER_ROOT_PATH]/Backend/src/main/resources/application.properties</b>
 <br>
-You want to look for the line that says: **`spring.datasource.password=`** and change the password with the one you entered during the installation of Postgres. This is how it should look:
+You want to look for the line that says: <b>spring.datasource.password=</b> and change the password with the one you entered during the installation of Postgres. This is how it should look:
 <br>
-[Insert database_password image]
+<div align="center">[[images/database_password.png]]</div>
 <br>
+
 ### Step 4 - Launching
 We are now ready to rock! From your IDE, run the Backend module. It should create and validate the database schema as well as insert some test data. The server address is: `http://localhost:8080`.
 <br><br>
