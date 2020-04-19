@@ -6,9 +6,9 @@ OAuth2 is a security protocol based on JWT (Json Web Token). It can be used for 
 In case of Ader, Oauth2 was used for creating a: <b>role-based authentication and authorization</b>
 <br>
 There are 3 main roles:
-* ROLE_ADMIN - Has access to everything
-* ROLE_ADVERTISER - Can create and manage offers, but cannot place bids on other offers
-* ROLE_USER - Can place bids on offers, but cannot create offers
+* <b>ROLE_ADMIN</b> - Has access to everything
+* <b>ROLE_ADVERTISER</b> - Can create and manage offers, but cannot place bids on other offers
+* <b>ROLE_USER</b> - Can place bids on offers, but cannot create offers
 
 Other that that, user accounts and offers are <b>public to everyone</b>, even users that are not logged-in.
 
