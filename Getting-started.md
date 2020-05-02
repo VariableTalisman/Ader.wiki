@@ -69,24 +69,50 @@ You want to look for the line that says: <b>spring.datasource.password=</b> and 
 <br>
 
 ### Step 4 - Launching
-We are now ready to rock! From your IDE, run the Backend module. It should create and validate the database schema as well as insert some test data. The server address is: `http://localhost:8080`.
+We are now ready to rock!
 <br><br>
+<b>Backend</b>
+<br>
+From your IDE, run the Backend module. It should create and validate the database schema as well as insert some test data. The server address is: `http://localhost:8080`.
+<br><br>
+<b>Frontend</b>
+<br>
 To launch the Frontend module, go to the same path as the **package.json** file (just like when you installed the dependencies) and execute the command:
 <br>
 `ng serve`
 <br>
 The application should start, and to access it, go to: `http://localhost:4200`
 <br><br>
+<b>API specs</b>
+<br>
 If you want to access the API specs, make a GET request to:
 <br>
-`http://localhost:8080/api-docs`
+`http://localhost:8080/v2/api-docs`
 <br>
-It will return the full OpenAPI V3 spec of the backend application. You can then copy and visualize it using tools like: [Swagger Editor](https://editor.swagger.io/)
+It will return the full OpenAPI V2 spec of the backend application. You can then copy and visualize it using tools like: [Swagger Editor](https://editor.swagger.io/)
 <br><br>
+<b>Swagger</b>
+<br>
+Swagger is a tool used for visualizing and testing application endpoints. To access Swagger, launch the Backend module and go to:
+<br>
+`http://localhost:8080/swagger-ui.html`
+<br>
+If you want to send request to secured endpoints, you will have to authenticate. Click on the "Authorize" button on the main Swagger page. A window will pop up asking for credentials. Enter the username and password of the user you want to log in as. The client Id and secret will already be filled for you. For client credentials location, leave them in the authorization header. For scopes, select both: Read and Write and click Authorize. You are now able to send requests to secured endpoints.
+<br>
+Test account:
+<br>
+**Login:** dev@dev.com
+<br>
+**Password:** dev
+<br><br>
+<b>Spring boot admin</b>
+<br>
 To monitor the Backend application, you can launch the Admin module, which doesn't need any configuration. To access it, go to: `http://localhost:8081`. If asked for login, enter:
 <br>
 **Login:** admin
 <br>
 **Password:** admin
 <br><br>
-The project logs can be found one level above the root path of the project.
+**Logs**
+<br>
+The project logs can be found in the root path of the project, in the "Logs" folder.
