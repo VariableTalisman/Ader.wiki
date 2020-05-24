@@ -3,7 +3,7 @@
     <tr>
       <th>Frontend component</th>
       <th>Path</th>
-      <th>Backend component</th>
+      <th>Backend resource</th>
     </tr>
   </thead>
   <tbody>
