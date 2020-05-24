@@ -32,3 +32,17 @@ The flow is as follows:
 
 ### Workflow diagram
 <div align="center">[[images/oauth2.png]]</div>
+
+### Frontend
+The Frontend module is the one requesting resources from the Backend. It is the Frontend's responsibility to store the tokens and add them to the http request. For Ader, the tokens are stored in local storage. The login component sends a request to `oauth/token`, which returns a token that is placed in local storage. It is worth mentioning that requests are sent with the token appended as a <b>request param</b> and is not placed in the Authorization header. Thus, a typical request looks like this:
+<br>
+`http://host:port:/...?access_token=...`
+<br>
+If an access token is not provided in the request, the Backend considers the user to be <b>anonymous</b>.
+<br>
+<br>
+<b>Anonymous</b> users can view offers and profiles but cannot place bids, create offers or change offer statuses.
+<br>
+<b>Influencers</b> can view offers and profiles and also place bids. They can change offer status only if they are assigned to it.
+<br>
+<b>Advertisers</b> can view offers and profiles but cannot place bids. They can change the offer status only if they are the author. They can also create new offers.
