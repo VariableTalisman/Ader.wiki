@@ -1,0 +1,46 @@
+<table>
+  <thead>
+    <tr>
+      <th>Frontend component</th>
+      <th>Path</th>
+      <th>Backend component</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>advertisement-format.service.ts</td>
+      <td>/rest/advertisement-format/**</td>
+      <td>AdvertisementFormatController.java</td>
+    </tr>
+    <tr>
+      <td>auth.service.ts</td>
+      <td>/oauth/token</td>
+      <td>TokenEndpoint.java</td>
+    </tr>
+    <tr>
+      <td>bid.service.ts</td>
+      <td>/rest/bid/**</td>
+      <td>BidController.java</td>
+    </tr>
+    <tr>
+      <td>category.service.ts</td>
+      <td>/rest/category/**</td>
+      <td>CategoryController.java</td>
+    </tr>
+    <tr>
+      <td>file.service.ts</td>
+      <td>/rest/file/**</td>
+      <td>FileController.java</td>
+    </tr>
+    <tr>
+      <td>offer.service.ts</td>
+      <td>/rest/offer/**</td>
+      <td>OfferController.java</td>
+    </tr>
+    <tr>
+      <td>user.service.ts</td>
+      <td>/rest/user/**</td>
+      <td>UserController.java</td>
+    </tr>
+  </tbody>
+</table>
