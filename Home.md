@@ -13,4 +13,4 @@ One of the reasons i chose this project is because i have it as a project for my
 The project currently has 3 modules: Backend, Frontend and Admin. The Backend module has most of it's entity schema complete. It has logging (Logback), database migration (Liquibase) and Security (OAuth2). The Frontend module currently has working offer browsing, offer creation, bid creation and offer assignment. The profiles pages are also almost done. It also has a simple admin page for control. The Admin module is used for monitoring the Backend application and allows us to change the loglevel at runtime, as well as give us a lot of other useful information.
 
 ### Future plans
-Further Frontend module work is required. Offer completion should be implemented.
+Further Frontend module work is required. Offer completion should be implemented. Also, more admin functionality should be added.
