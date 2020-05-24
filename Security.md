@@ -40,6 +40,8 @@ The Frontend module is the one requesting resources from the Backend. It is the 
 <br>
 If an access token is not provided in the request, the Backend considers the user to be <b>anonymous</b>.
 <br>
+Components that have restrictions based on authentication or roles make use of guards. Ader has 2 guards: AuthGuard and RoleGuard. AuthGuard allows the user to access a route only if the user is authenticated. RoleGuard allows the user to access the route only if the user has the required role.
+<br>
 <br>
 <b>Anonymous</b> users can view offers and profiles but cannot place bids, create offers or change offer statuses.
 <br>
