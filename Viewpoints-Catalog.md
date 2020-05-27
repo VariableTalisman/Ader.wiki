@@ -1,4 +1,7 @@
 ## Functional Viewpoint
+### Components and connectors view
+<div align="center">[[images/components_diagram.png]]</div>
+
 ### Layered application architecture
 <div align="center">[[images/layered_architecture.png]]</div>
 
