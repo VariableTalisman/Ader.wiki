@@ -29,6 +29,5 @@ An attempt to customize Spring Boot Admin was made. For that, a new module was a
   <li><a href="https://github.com/VariableTalisman/Ader/commit/c6067e7a61bed76baa8ea69f361638e58aef14a2">#1</a>
   <li><a href="https://github.com/VariableTalisman/Ader/commit/fd0604630cfc7a02844abb7b40e34bc4b4f156db">#2</a>
 </ul>
-<br>
 <h2>Frontend module</h2>
 The Frontend module also contains a set of privileges for the users that have the ADMIN role. ADMINS have access to an admin dashboard and routes for adding/removing categories and advertisement formats.
